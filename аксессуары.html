@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Салон сотовой связи"МАД"</title>
+    <link rel="stylesheet" href="цсс.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<header class="site-header">
+    <div class="header-main">
+        <a href="#" class="brand"><img src="./лого.jpg" alt="" height="100px" width="100px" class="img-1" style="margin-top: 5px;"></a>
+        <div class="text-field">
+            <input class="text-field__input" type="text" name="login" id="login" placeholder="Search" value="">
+        </div>
+        <nav>
+            <ul class="menu-bar">
+                <li><a href="index.html" class="menu-bar-item">Главная</a> </li>
+                <li><a href="телефоны.html" class="menu-bar-item">Мобильные телефоны</a></li>
+                <li><a href="ноутбуки.html" class="menu-bar-item">Ноутбуки</a></li> 
+                <li><a href="дом.html" class="menu-bar-item">Умный дом</a></li> 
+                <li><a href="аксессуары.html" class="menu-bar-item">Аксессуары</a></li>  
+                <li><div class="buttons-wrapper">
+                    <div><a class="click-btn btn-style2" href="./корзина.html">Корзина</a></div>
+                </li>
+            </ul>
+        </nav>
+</header>
+<body>
+    <div class="main-body">
+        <div class="hotel-block">
+            <img src="https://illan-gifts.ru/api/images/vneshnyj-akkumuliator-so-vstroennym-kabelem-xiaomi-33w-power-bank-20000-mah-synyj-1582518.jpeg" alt="" class="hotel-1">
+            <h5>Внешний аккумулятор Xiaomi 20000 mАh</h5>
+            <p class="chertochka"></p>
+            <h2></h2>
+            <button class="click-btn btn-style2" onclick="addToCart('Внешний аккумулятор Xiaomi 20000 mАh')">В корзину</button>
+
+        </div>
+            <div class="hotel-block">
+                <img src="https://st.aestatic.net/items-img/R/9/L/7/A7bdbdb210c0846fbbeb634b98c195b0ej.jpg_960x960.jpg" alt="" class="hotel-1">
+                <h5>Автомобильный держатель Xiaomi</h5>
+                <p class="chertochka"></p>
+                <h2></h2>
+                <button class="click-btn btn-style2" onclick="addToCart('Автомобильный держатель Xiaomi')">В корзину</button>
+            </div>
+            <div class="hotel-block">
+                <img src="https://avatars.mds.yandex.net/get-mpic/11482776/2a00000194340170f0b0ab318351397bde98/orig" alt="" class="hotel-1">
+                <h5>Стилус Anker A7168P21</h5>
+                <p class="chertochka"></p>
+                <h2></h2>
+                <button class="click-btn btn-style2" onclick="addToCart('Стилус Anker A7168P21')">В корзину</button>
+            </div>
+            <div class="hotel-block">
+                <img src="https://avatars.mds.yandex.net/get-mpic/4721581/2a00000192c3b13c5b6154fd7cc1790ee575/9" alt="" class="hotel-1">
+                <h5>Беспроводная мышь Xiaomi Wireless</h5>
+                <p class="chertochka"></p>
+                <h2></h2>
+                <button class="click-btn btn-style2" onclick="addToCart('Беспроводная мышь Xiaomi Wireless')">В корзину</button>
+            </div>
+            <div class="hotel-block">
+                <img src="https://avatars.mds.yandex.net/get-mpic/4599566/2a00000194bbaeb3edbeb60fb919a1e8ae0b/orig" alt="" class="hotel-1">
+                <h5>Клавиатура wireless SmartBuy</h5>
+                <p class="chertochka"></p>
+                <h2></h2>
+                <button class="click-btn btn-style2" onclick="addToCart('Клавиатура wireless SmartBuy')">В корзину</button>
+            </div>
+            <div class="hotel-block">
+                <img src="https://mi-shop.kg/wp-content/uploads/2023/02/xiaomi-mijia-photo-printer-1s_large.png" alt="" class="hotel-1">
+                <h5>Фотопринтер Xiaomi Instant</h5>
+                <p class="chertochka"></p>
+                <h2></h2>
+                <button class="click-btn btn-style2" onclick="addToCart('Фотопринтер Xiaomi Instant')">В корзину</button>
+            </div>
+        </div>
+        <script>
+    
+            function addToCart(itemName) {
+                var selectedItems = JSON.parse(localStorage.getItem("selectedItems")) || [];
+                var existingItem = selectedItems.find(function(item) {
+                    return item[0] === itemName;
+                });
+    
+                if (existingItem) {
+                    existingItem[1]++;
+                } else {
+                    selectedItems.push([itemName, 1]);
+                }
+    
+                localStorage.setItem("selectedItems", JSON.stringify(selectedItems));
+                console.log(selectedItems);
+            }
+        </script>
+        
+</body>
+
+<footer>
+    <div class="icons-list">
+        <li class="icons">Phone number - 8 968 941 70 50</li>
+        <li class="icons">Social Network - mda.svyaz@gmail.com</li>
+    <div>
+</footer>
+</html>
